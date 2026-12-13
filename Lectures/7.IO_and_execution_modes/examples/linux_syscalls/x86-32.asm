@@ -1,4 +1,4 @@
-; https://chromium.googlesource.com/chromiumos/docs/+/HEAD/constants/syscalls.md#x86-32_bit
+; https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/#x86-32-bit
 
 section .rodata
 str: db "Hello world!", 13,10,0

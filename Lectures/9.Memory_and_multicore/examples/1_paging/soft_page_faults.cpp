@@ -1,5 +1,5 @@
-#include "memory"
-#include "scoped_timer.h"
+#include <memory>
+#include <scope_timer.hpp>
 #include <iostream>
 // There is 'inline' keyword in C/C++, but there is no 'noinline'.
 // Each compiler has its own way to mark a function noinline.
@@ -12,7 +12,7 @@
 
 
 noinline void fill(volatile int* arr, size_t size, int value = 0){
-    ScopedTimer s{};
+    scope_timer s{"Fill"};
 
     for(size_t i = 0; i < size; ++i)
         arr[i] = value;
